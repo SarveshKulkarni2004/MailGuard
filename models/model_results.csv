@@ -1,0 +1,5 @@
+Model,CV F1
+Multinomial Naive Bayes,0.9373141366627591
+Complement Naive Bayes,0.9379190547070344
+Logistic Regression,0.9715164790675873
+Linear SVM,0.9754302734911147
